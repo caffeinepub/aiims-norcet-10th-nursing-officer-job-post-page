@@ -1,0 +1,331 @@
+{
+  "kind": "build_request",
+  "title": "AIIMS NORCET 10th Nursing Officer 2026 – SEO-Optimized Government Job Post Page",
+  "projectName": "NORCET Job Portal",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Inject SEO meta tags in the HTML document head: Meta Title (max 60 chars): 'AIIMS NORCET 10th Nursing Officer Online Form 2026', Meta Description (max 160 chars): 'AIIMS NORCET 10th 2026: Apply Online for 2551 Nursing Officer Posts. Check Eligibility, Dates, Vacancy Details & Apply Before 16 March 2026.', canonical slug path '/aiims-norcet-10th-nursing-officer-2026', and embed a JSON-LD FAQ Schema script in the head for the 8+ FAQ items.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Meta Title (60 characters)",
+          "Meta Description (160 characters)",
+          "SEO Slug: aiims-norcet-10th-nursing-officer-2026",
+          "Enable FAQ Schema"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Meta title tag is present and under 60 characters",
+        "Meta description tag is present and under 160 characters",
+        "JSON-LD script tag with @type FAQPage is injected in document head",
+        "At least 8 FAQ items are included in the schema"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement a sticky top breaking-news red bar with bold white text: '🔥 AIIMS NORCET 10th Nursing Officer 2551 Vacancy 2026 – Apply Now!' with a pulsing/blinking animation to create urgency. The bar must be full-width and appear above all page content.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Top Breaking News Red Bar",
+          "🔥 AIIMS NORCET 10th Nursing Officer 2551 Vacancy 2026 – Apply Now!"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Red banner is visible at the very top of the page",
+        "Text is bold white on red background",
+        "Banner has a visual urgency indicator (animation or blinking icon)",
+        "Banner is full-width on all screen sizes"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Render a large H1 heading below the breaking news bar: 'AIIMS NORCET 10th Nursing Officer Online Form 2026 – 2551 Posts'. Below it, add a sub-headline with emotional trigger words: 'Massive Vacancy | Golden Opportunity | Limited Time | Apply Fast'. Style the H1 prominently with a dark background highlight box or gradient accent for visual authority.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Big H1 Heading",
+          "AIIMS NORCET 10th Nursing Officer Online Form 2026 – 2551 Posts",
+          "Massive Vacancy",
+          "Golden Opportunity",
+          "Limited Time",
+          "Apply Fast"
+        ]
+      },
+      "acceptanceCriteria": [
+        "H1 tag contains the exact focus keyword phrase",
+        "Emotional trigger words are visible below or alongside the H1",
+        "H1 section is visually prominent with highlight box or accent",
+        "H1 is the only H1 on the page"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Build a 'Quick Highlights' overview table section under an H2 heading 'Quick Overview / Sarkari Job Highlights' with 8 rows: Organization (All India Institute of Medical Sciences (AIIMS)), Exam Name (NORCET 10th 2026), Total Posts (2551), Start Date (24 February 2026), Last Date (16 March 2026), Application Mode (Online), Category (Government Job), Location (All India). Style the table with alternating row colors, bold left-column labels, and a colored header row. Add a CTA button 'Apply Online Now 👉' below this section.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Highlight Overview Table",
+          "Organization: All India Institute of Medical Sciences (AIIMS)",
+          "Total Posts: 2551",
+          "Start Date: 24 February 2026",
+          "Last Date: 16 March 2026"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Table has all 8 specified rows with correct data",
+        "Table has alternating row shading and bold label column",
+        "CTA button 'Apply Online Now 👉' appears below the table",
+        "Section uses an H2 heading"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Add an 'Important Dates' section under H2 heading with a styled table listing: Online Application Start Date (24 February 2026), Online Application Last Date (16 March 2026), Fee Payment Last Date (16 March 2026), Admit Card Release (To Be Announced), Exam Date (To Be Announced), Result Declaration (To Be Announced). Use a red or orange color accent on deadline rows to highlight urgency. Add a CTA 'Apply Online Now 👉' and '📲 Join WhatsApp for Fast Updates' buttons below.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Important Dates Section (Table Format)",
+          "Start Date: 24 February 2026",
+          "Last Date: 16 March 2026"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Table includes all 6 date rows",
+        "Deadline rows (Last Date) are visually highlighted in red/orange",
+        "Two CTA buttons appear below the section",
+        "Section uses an H2 heading"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Build an 'Eligibility Criteria' section under H2 heading with three H3 subsections: (1) Educational Qualification – B.Sc Nursing or equivalent recognized by Indian Nursing Council; (2) Age Limit – Minimum 18 years, Maximum 30 years as of closing date; (3) Age Relaxation – SC/ST: 5 years, OBC: 3 years, PwD: 10 years, Ex-Servicemen: as per govt rules; (4) Experience – Fresher candidates may apply; experience preferred but not mandatory. Present content in styled highlight boxes with icons. Add 'Apply Online Now 👉' CTA below.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Eligibility Section",
+          "Educational Qualification",
+          "Age Limit",
+          "Age Relaxation",
+          "Experience (if applicable)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Three H3 subsections exist under the H2",
+        "Age relaxation table or list covers SC/ST/OBC/PwD/Ex-Servicemen",
+        "Content is in visually distinct highlight boxes",
+        "CTA button appears below the section"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Add a 'Vacancy Details' section under H2 heading with a table showing post-wise breakdown: Nursing Officer (General) – various AIIMS institutions, total 2551 posts. Include columns: Post Name, Category/Institute, Total Vacancies. Style with a colored header and hover row highlight. Add CTA 'Apply Online Now 👉' below.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Vacancy Details (Table Format)",
+          "Total Posts: 2551",
+          "Nursing Officer 2551 Vacancy"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Table shows post name, institute/category, and vacancy count columns",
+        "Total row shows 2551 posts",
+        "Table has styled header and hover effect",
+        "CTA button appears below the section"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Add a 'Selection Process' section under H2 heading with three H3 sub-items: (1) Computer Based Test (CBT) – Objective MCQ paper; (2) Document Verification; (3) Medical Examination. Present as a numbered step-flow with bold titles and brief descriptions. Add '📢 Join Telegram Channel' CTA below.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Selection Process Section"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Three selection steps are shown in order",
+        "Each step has an H3 or bold title with description",
+        "Telegram CTA button is present below the section",
+        "Section uses an H2 heading"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Add an 'Application Fee' section under H2 heading with a styled table: General/OBC/EWS – Rs. 3000, SC/ST/PwD – Rs. 0 (Exempted), Payment Mode – Online (Net Banking/Debit/Credit Card/UPI). Use green color for exempted rows and highlight the payment deadline. Add 'Apply Online Now 👉' CTA below.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Application Fee Section (Table)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Table shows fee for General/OBC/EWS, SC/ST/PwD categories",
+        "Exempted category row is visually distinct (green)",
+        "Payment mode is listed",
+        "CTA button appears below"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Add a 'How To Apply' section under H2 heading with a numbered step-by-step guide: Step 1 – Visit official AIIMS website (aiimsexams.ac.in); Step 2 – Click on 'New Registration' and fill in personal details; Step 3 – Upload required documents (Photo, Signature, ID Proof); Step 4 – Pay application fee online; Step 5 – Submit and download confirmation. Style as a vertical numbered stepper with colored step indicators. Add CTA '👉 Apply Online Now' below.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "How To Apply (Step-by-Step Guide)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "5 numbered steps are displayed in a visual stepper layout",
+        "Each step has a colored number indicator",
+        "CTA button appears after the last step",
+        "Section uses an H2 heading"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Add an 'Important Links' section under H2 heading with three visually prominent link cards or button rows: (1) Apply Online – href placeholder '#apply-online', opens in new tab; (2) Official Notification PDF – href placeholder '#notification-pdf', opens in new tab; (3) Official Website – href to 'https://aiimsexams.ac.in', opens in new tab. Style as a table or card grid with green/blue button badges. Also include '📲 Join WhatsApp for Fast Updates' linking to https://whatsapp.com/channel/0029VbBS8Wp5PO14qlHSRc3U and '📢 Join Telegram Channel' linking to https://t.me/jobsindiaa_official as prominent CTA buttons.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Important Links Section",
+          "Apply Online",
+          "Official Notification PDF",
+          "Official Website",
+          "WhatsApp Channel Link: https://whatsapp.com/channel/0029VbBS8Wp5PO14qlHSRc3U",
+          "Telegram Link: https://t.me/jobsindiaa_official"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Three link rows/cards are visible with styled badges",
+        "WhatsApp button links to exact URL provided",
+        "Telegram button links to exact URL provided",
+        "Official website link opens aiimsexams.ac.in in a new tab"
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Add a FAQ section under H2 heading 'Frequently Asked Questions (FAQs)' with minimum 8 questions and answers in an accordion/expandable format. Questions must include: (1) What is AIIMS NORCET 10th 2026? (2) How many vacancies are there in NORCET 10? (3) What is the last date to apply for AIIMS NORCET 2026? (4) What is the age limit for NORCET 10th? (5) What is the application fee for AIIMS NORCET? (6) What is the educational qualification required? (7) What is the selection process for AIIMS NORCET? (8) How to apply online for AIIMS NORCET 10th 2026? Answers should be informative, 40–80 words each. The same FAQ data must also be embedded as JSON-LD FAQ Schema in the document head (linked from REQ-1).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Add FAQ section (Minimum 8 questions)",
+          "Enable FAQ Schema"
+        ]
+      },
+      "acceptanceCriteria": [
+        "At least 8 FAQ items are rendered on the page as an accordion",
+        "Each answer is 40–80 words",
+        "Corresponding JSON-LD FAQPage schema is present in the document head",
+        "Section uses an H2 heading"
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "text": "Add an 'Internal Links / Related Jobs' navigation section at the bottom of the page with four styled link cards or tags: (1) Latest Nursing Jobs, (2) AIIMS Recruitment, (3) Government Jobs 2026, (4) Admit Card Section. These should function as anchor links or placeholder href links styled as clickable badges/chips. This serves both user navigation and internal linking SEO signals.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Add internal linking suggestions",
+          "Latest Nursing Jobs",
+          "AIIMS Recruitment",
+          "Government Jobs 2026",
+          "Admit Card Section"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Four internal link items are rendered as styled clickable elements",
+        "Links are grouped in a visually distinct 'Related Jobs' section",
+        "Section appears near the bottom of the page"
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "text": "Apply a premium, trust-inspiring visual design theme across the entire page: (1) Color palette using deep navy/dark teal as primary, bold red/orange accents for urgency elements, white and light grey for content backgrounds; (2) Clean card-based layout with generous padding and subtle drop shadows; (3) Bold typography hierarchy – large H1, clear H2/H3 sizing, readable body text; (4) Mobile-first responsive layout with tables scrollable horizontally on small screens; (5) Sticky top navigation or breadcrumb trail showing 'Home > Government Jobs > AIIMS Recruitment'; (6) Featured image placeholder at the top of the article with ALT text 'AIIMS NORCET 10th Nursing Officer Online Form 2026'; (7) Hindi + English mixed content wording for select labels (e.g., 'आवेदन करें / Apply Now', 'महत्वपूर्ण तिथियां / Important Dates') to appeal to the Hindi-speaking audience.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Make layout more premium than Sarkari Result",
+          "Clean spacing",
+          "Bold highlight boxes",
+          "Mobile optimized",
+          "Simple Hindi + English mix",
+          "Add 1 featured image suggestion with ALT tag"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Page uses a consistent deep navy + red/orange color scheme",
+        "All section tables are horizontally scrollable on mobile",
+        "Featured image area with correct ALT text is present near the H1",
+        "Breadcrumb navigation is visible",
+        "Select section headings include Hindi translations",
+        "Page layout looks visually premium and trustworthy"
+      ]
+    }
+  ],
+  "constraints": [
+    "WhatsApp link must be exactly: https://whatsapp.com/channel/0029VbBS8Wp5PO14qlHSRc3U",
+    "Telegram link must be exactly: https://t.me/jobsindiaa_official",
+    "Do not use blue & purple as the primary color palette",
+    "All vacancy figures, dates, and fee amounts must match user-provided data exactly",
+    "FAQ JSON-LD schema must conform to schema.org FAQPage type"
+  ],
+  "nonGoals": [
+    "No backend database or Motoko canister logic required – this is a static content page",
+    "No user authentication or login functionality",
+    "No form submission processing – Apply Online links are external placeholders",
+    "No real-time data fetching",
+    "No multi-page routing – single page layout only"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Official-looking government recruitment banner with AIIMS logo style, bold white text on deep navy-to-dark-teal gradient background, featuring a nursing officer silhouette icon and the number '2551' prominently displayed (aiims-norcet-banner.dim_1200x400.png)"
+    ],
+    "edits": []
+  }
+}

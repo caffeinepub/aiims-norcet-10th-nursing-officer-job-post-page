@@ -1,0 +1,175 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "SEO-optimized, mobile-friendly government job post page for AIIMS NORCET 10th Nursing Officer Online Form 2026. Modern and premium design inspired by SarkariResult.com with urgent/high-converting style, full page structure (breaking news bar, overview table, dates, eligibility, vacancy details, selection process, fees, how to apply, important links), CTA buttons, FAQ schema, Hindi+English mix content, and internal linking suggestions.",
+  "architectural_notes": [
+    "Page must be mobile-optimized, fast loading, with clean spacing and bold highlight boxes",
+    "Content must be 1200+ words with Hindi + English mix and 1.5%-2% keyword density",
+    "SEO slug: aiims-norcet-10th-nursing-officer-2026; include FAQ JSON-LD schema"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Official-looking government recruitment banner with AIIMS logo style, bold white text on deep navy-to-dark-teal gradient background, featuring a nursing officer silhouette icon and the number '2551' prominently displayed (aiims-norcet-banner.dim_1200x400.png)",
+  "existing_features": [
+    {
+      "id": "feature-inject-seo-meta-tags-in-the-html-document-head-meta-title-max-60-chars-aiims-norcet-10th-nursing-officer-online-form-2026-meta-description-max-160-chars-aiims-norcet-10th-2026-apply-online-for-2551-nursing-officer-posts-check-eligibility-dates-vacancy-details-apply-before-16-march-2026-canonical-slug-path-aiims-norcet-10th-nursing-officer-2026-and-embed-a-json-ld-faq-schema-script-in-the-head-for-the-8-faq-items",
+      "title": "Inject SEO meta tags in the HTML document head: Meta Title (max 60 chars): 'AIIMS NORCET 10th Nursing Officer Online Form 2026', Meta Description (max 160 chars): 'AIIMS NORCET 10th 2026: Apply Online for 2551 Nursing Officer Posts. Check Eligibility, Dates, Vacancy Details & Apply Before 16 March 2026.', canonical slug path '/aiims-norcet-10th-nursing-officer-2026', and embed a JSON-LD FAQ Schema script in the head for the 8+ FAQ items.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-sticky-top-breaking-news-red-bar-with-bold-white-text-aiims-norcet-10th-nursing-officer-2551-vacancy-2026-apply-now-with-a-pulsing-blinking-animation-to-create-urgency-the-bar-must-be-full-width-and-appear-above-all-page-content",
+      "title": "Implement a sticky top breaking-news red bar with bold white text: '🔥 AIIMS NORCET 10th Nursing Officer 2551 Vacancy 2026 – Apply Now!' with a pulsing/blinking animation to create urgency. The bar must be full-width and appear above all page content.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-a-large-h1-heading-below-the-breaking-news-bar-aiims-norcet-10th-nursing-officer-online-form-2026-2551-posts-below-it-add-a-sub-headline-with-emotional-trigger-words-massive-vacancy-golden-opportunity-limited-time-apply-fast-style-the-h1-prominently-with-a-dark-background-highlight-box-or-gradient-accent-for-visual-authority",
+      "title": "Render a large H1 heading below the breaking news bar: 'AIIMS NORCET 10th Nursing Officer Online Form 2026 – 2551 Posts'. Below it, add a sub-headline with emotional trigger words: 'Massive Vacancy | Golden Opportunity | Limited Time | Apply Fast'. Style the H1 prominently with a dark background highlight box or gradient accent for visual authority.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-quick-highlights-overview-table-section-under-an-h2-heading-quick-overview-sarkari-job-highlights-with-8-rows-organization-all-india-institute-of-medical-sciences-aiims-exam-name-norcet-10th-2026-total-posts-2551-start-date-24-february-2026-last-date-16-march-2026-application-mode-online-category-government-job-location-all-india-style-the-table-with-alternating-row-colors-bold-left-column-labels-and-a-colored-header-row-add-a-cta-button-apply-online-now-below-this-section",
+      "title": "Build a 'Quick Highlights' overview table section under an H2 heading 'Quick Overview / Sarkari Job Highlights' with 8 rows: Organization (All India Institute of Medical Sciences (AIIMS)), Exam Name (NORCET 10th 2026), Total Posts (2551), Start Date (24 February 2026), Last Date (16 March 2026), Application Mode (Online), Category (Government Job), Location (All India). Style the table with alternating row colors, bold left-column labels, and a colored header row. Add a CTA button 'Apply Online Now 👉' below this section.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-important-dates-section-under-h2-heading-with-a-styled-table-listing-online-application-start-date-24-february-2026-online-application-last-date-16-march-2026-fee-payment-last-date-16-march-2026-admit-card-release-to-be-announced-exam-date-to-be-announced-result-declaration-to-be-announced-use-a-red-or-orange-color-accent-on-deadline-rows-to-highlight-urgency-add-a-cta-apply-online-now-and-join-whatsapp-for-fast-updates-buttons-below",
+      "title": "Add an 'Important Dates' section under H2 heading with a styled table listing: Online Application Start Date (24 February 2026), Online Application Last Date (16 March 2026), Fee Payment Last Date (16 March 2026), Admit Card Release (To Be Announced), Exam Date (To Be Announced), Result Declaration (To Be Announced). Use a red or orange color accent on deadline rows to highlight urgency. Add a CTA 'Apply Online Now 👉' and '📲 Join WhatsApp for Fast Updates' buttons below.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-an-eligibility-criteria-section-under-h2-heading-with-three-h3-subsections-1-educational-qualification-b-sc-nursing-or-equivalent-recognized-by-indian-nursing-council-2-age-limit-minimum-18-years-maximum-30-years-as-of-closing-date-3-age-relaxation-sc-st-5-years-obc-3-years-pwd-10-years-ex-servicemen-as-per-govt-rules-4-experience-fresher-candidates-may-apply-experience-preferred-but-not-mandatory-present-content-in-styled-highlight-boxes-with-icons-add-apply-online-now-cta-below",
+      "title": "Build an 'Eligibility Criteria' section under H2 heading with three H3 subsections: (1) Educational Qualification – B.Sc Nursing or equivalent recognized by Indian Nursing Council; (2) Age Limit – Minimum 18 years, Maximum 30 years as of closing date; (3) Age Relaxation – SC/ST: 5 years, OBC: 3 years, PwD: 10 years, Ex-Servicemen: as per govt rules; (4) Experience – Fresher candidates may apply; experience preferred but not mandatory. Present content in styled highlight boxes with icons. Add 'Apply Online Now 👉' CTA below.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-vacancy-details-section-under-h2-heading-with-a-table-showing-post-wise-breakdown-nursing-officer-general-various-aiims-institutions-total-2551-posts-include-columns-post-name-category-institute-total-vacancies-style-with-a-colored-header-and-hover-row-highlight-add-cta-apply-online-now-below",
+      "title": "Add a 'Vacancy Details' section under H2 heading with a table showing post-wise breakdown: Nursing Officer (General) – various AIIMS institutions, total 2551 posts. Include columns: Post Name, Category/Institute, Total Vacancies. Style with a colored header and hover row highlight. Add CTA 'Apply Online Now 👉' below.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-selection-process-section-under-h2-heading-with-three-h3-sub-items-1-computer-based-test-cbt-objective-mcq-paper-2-document-verification-3-medical-examination-present-as-a-numbered-step-flow-with-bold-titles-and-brief-descriptions-add-join-telegram-channel-cta-below",
+      "title": "Add a 'Selection Process' section under H2 heading with three H3 sub-items: (1) Computer Based Test (CBT) – Objective MCQ paper; (2) Document Verification; (3) Medical Examination. Present as a numbered step-flow with bold titles and brief descriptions. Add '📢 Join Telegram Channel' CTA below.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-application-fee-section-under-h2-heading-with-a-styled-table-general-obc-ews-rs-3000-sc-st-pwd-rs-0-exempted-payment-mode-online-net-banking-debit-credit-card-upi-use-green-color-for-exempted-rows-and-highlight-the-payment-deadline-add-apply-online-now-cta-below",
+      "title": "Add an 'Application Fee' section under H2 heading with a styled table: General/OBC/EWS – Rs. 3000, SC/ST/PwD – Rs. 0 (Exempted), Payment Mode – Online (Net Banking/Debit/Credit Card/UPI). Use green color for exempted rows and highlight the payment deadline. Add 'Apply Online Now 👉' CTA below.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-how-to-apply-section-under-h2-heading-with-a-numbered-step-by-step-guide-step-1-visit-official-aiims-website-aiimsexams-ac-in-step-2-click-on-new-registration-and-fill-in-personal-details-step-3-upload-required-documents-photo-signature-id-proof-step-4-pay-application-fee-online-step-5-submit-and-download-confirmation-style-as-a-vertical-numbered-stepper-with-colored-step-indicators-add-cta-apply-online-now-below",
+      "title": "Add a 'How To Apply' section under H2 heading with a numbered step-by-step guide: Step 1 – Visit official AIIMS website (aiimsexams.ac.in); Step 2 – Click on 'New Registration' and fill in personal details; Step 3 – Upload required documents (Photo, Signature, ID Proof); Step 4 – Pay application fee online; Step 5 – Submit and download confirmation. Style as a vertical numbered stepper with colored step indicators. Add CTA '👉 Apply Online Now' below.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-important-links-section-under-h2-heading-with-three-visually-prominent-link-cards-or-button-rows-1-apply-online-href-placeholder-apply-online-opens-in-new-tab-2-official-notification-pdf-href-placeholder-notification-pdf-opens-in-new-tab-3-official-website-href-to-https-aiimsexams-ac-in-opens-in-new-tab-style-as-a-table-or-card-grid-with-green-blue-button-badges-also-include-join-whatsapp-for-fast-updates-linking-to-https-whatsapp-com-channel-0029vbbs8wp5po14qlhsrc3u-and-join-telegram-channel-linking-to-https-t-me-jobsindiaa-official-as-prominent-cta-buttons",
+      "title": "Add an 'Important Links' section under H2 heading with three visually prominent link cards or button rows: (1) Apply Online – href placeholder '#apply-online', opens in new tab; (2) Official Notification PDF – href placeholder '#notification-pdf', opens in new tab; (3) Official Website – href to 'https://aiimsexams.ac.in', opens in new tab. Style as a table or card grid with green/blue button badges. Also include '📲 Join WhatsApp for Fast Updates' linking to https://whatsapp.com/channel/0029VbBS8Wp5PO14qlHSRc3U and '📢 Join Telegram Channel' linking to https://t.me/jobsindiaa_official as prominent CTA buttons.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-faq-section-under-h2-heading-frequently-asked-questions-faqs-with-minimum-8-questions-and-answers-in-an-accordion-expandable-format-questions-must-include-1-what-is-aiims-norcet-10th-2026-2-how-many-vacancies-are-there-in-norcet-10-3-what-is-the-last-date-to-apply-for-aiims-norcet-2026-4-what-is-the-age-limit-for-norcet-10th-5-what-is-the-application-fee-for-aiims-norcet-6-what-is-the-educational-qualification-required-7-what-is-the-selection-process-for-aiims-norcet-8-how-to-apply-online-for-aiims-norcet-10th-2026-answers-should-be-informative-40-80-words-each-the-same-faq-data-must-also-be-embedded-as-json-ld-faq-schema-in-the-document-head-linked-from-req-1",
+      "title": "Add a FAQ section under H2 heading 'Frequently Asked Questions (FAQs)' with minimum 8 questions and answers in an accordion/expandable format. Questions must include: (1) What is AIIMS NORCET 10th 2026? (2) How many vacancies are there in NORCET 10? (3) What is the last date to apply for AIIMS NORCET 2026? (4) What is the age limit for NORCET 10th? (5) What is the application fee for AIIMS NORCET? (6) What is the educational qualification required? (7) What is the selection process for AIIMS NORCET? (8) How to apply online for AIIMS NORCET 10th 2026? Answers should be informative, 40–80 words each. The same FAQ data must also be embedded as JSON-LD FAQ Schema in the document head (linked from REQ-1).",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-internal-links-related-jobs-navigation-section-at-the-bottom-of-the-page-with-four-styled-link-cards-or-tags-1-latest-nursing-jobs-2-aiims-recruitment-3-government-jobs-2026-4-admit-card-section-these-should-function-as-anchor-links-or-placeholder-href-links-styled-as-clickable-badges-chips-this-serves-both-user-navigation-and-internal-linking-seo-signals",
+      "title": "Add an 'Internal Links / Related Jobs' navigation section at the bottom of the page with four styled link cards or tags: (1) Latest Nursing Jobs, (2) AIIMS Recruitment, (3) Government Jobs 2026, (4) Admit Card Section. These should function as anchor links or placeholder href links styled as clickable badges/chips. This serves both user navigation and internal linking SEO signals.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-premium-trust-inspiring-visual-design-theme-across-the-entire-page-1-color-palette-using-deep-navy-dark-teal-as-primary-bold-red-orange-accents-for-urgency-elements-white-and-light-grey-for-content-backgrounds-2-clean-card-based-layout-with-generous-padding-and-subtle-drop-shadows-3-bold-typography-hierarchy-large-h1-clear-h2-h3-sizing-readable-body-text-4-mobile-first-responsive-layout-with-tables-scrollable-horizontally-on-small-screens-5-sticky-top-navigation-or-breadcrumb-trail-showing-home-government-jobs-aiims-recruitment-6-featured-image-placeholder-at-the-top-of-the-article-with-alt-text-aiims-norcet-10th-nursing-officer-online-form-2026-7-hindi-english-mixed-content-wording-for-select-labels-e-g-apply-now-important-dates-to-appeal-to-the-hindi-speaking-audience",
+      "title": "Apply a premium, trust-inspiring visual design theme across the entire page: (1) Color palette using deep navy/dark teal as primary, bold red/orange accents for urgency elements, white and light grey for content backgrounds; (2) Clean card-based layout with generous padding and subtle drop shadows; (3) Bold typography hierarchy – large H1, clear H2/H3 sizing, readable body text; (4) Mobile-first responsive layout with tables scrollable horizontally on small screens; (5) Sticky top navigation or breadcrumb trail showing 'Home > Government Jobs > AIIMS Recruitment'; (6) Featured image placeholder at the top of the article with ALT text 'AIIMS NORCET 10th Nursing Officer Online Form 2026'; (7) Hindi + English mixed content wording for select labels (e.g., 'आवेदन करें / Apply Now', 'महत्वपूर्ण तिथियां / Important Dates') to appeal to the Hindi-speaking audience.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Top breaking news red bar with urgent vacancy announcement",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Highlight overview table with organization, exam, posts, dates, mode, category, location",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Important dates, eligibility, vacancy details, selection process, application fee sections in table format",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "How To Apply step-by-step guide and Important Links section with Apply Online, Notification PDF, Official Website",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "CTA buttons after every major section: Apply Online Now, Join WhatsApp, Join Telegram with provided links",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "FAQ section (minimum 8 questions) with FAQ Schema markup enabled",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "SEO setup: meta title, meta description, slug, keyword density, H2/H3 headings, internal linking suggestions, featured image ALT tag",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "AIIMS NORCET 10th Nursing Officer Job Post Page",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

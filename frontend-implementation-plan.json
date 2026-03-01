@@ -1,0 +1,331 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "AIIMS NORCET 10th Nursing Officer 2026 – SEO-Optimized Government Job Post Page",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Inject SEO meta tags and JSON-LD FAQ Schema in document head",
+      "acceptanceCriteria": [
+        "Meta title tag is present and under 60 characters",
+        "Meta description tag is present and under 160 characters",
+        "JSON-LD script tag with @type FAQPage is injected in document head",
+        "At least 8 FAQ items are included in the schema"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Add meta title 'AIIMS NORCET 10th Nursing Officer Online Form 2026' (60 chars max), meta description 'AIIMS NORCET 10th 2026: Apply Online for 2551 Nursing Officer Posts. Check Eligibility, Dates, Vacancy Details & Apply Before 16 March 2026.' (160 chars max), canonical link with path '/aiims-norcet-10th-nursing-officer-2026', and JSON-LD FAQPage schema script containing 8+ FAQ items in the document head."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Implement sticky breaking-news red urgency bar at top",
+      "acceptanceCriteria": [
+        "Red banner is visible at the very top of the page",
+        "Text is bold white on red background",
+        "Banner has a visual urgency indicator (animation or blinking icon)",
+        "Banner is full-width on all screen sizes"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/BreakingNewsBar.tsx",
+          "operation": "create",
+          "description": "Create a sticky red banner component with bold white text '🔥 AIIMS NORCET 10th Nursing Officer 2551 Vacancy 2026 – Apply Now!' with pulsing animation on the fire emoji or text. Use position sticky, full-width, z-index high, red background (#DC2626 or similar), white bold text, and CSS keyframe animation for urgency effect."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render BreakingNewsBar component at the very top of the app layout, above all other content including header/navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Render large H1 heading with emotional trigger sub-headline",
+      "acceptanceCriteria": [
+        "H1 tag contains the exact focus keyword phrase",
+        "Emotional trigger words are visible below or alongside the H1",
+        "H1 section is visually prominent with highlight box or accent",
+        "H1 is the only H1 on the page"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "create",
+          "description": "Create hero section component with H1 'AIIMS NORCET 10th Nursing Officer Online Form 2026 – 2551 Posts' styled with dark background highlight box or gradient accent (deep navy/teal), and sub-headline containing emotional triggers 'Massive Vacancy | Golden Opportunity | Limited Time | Apply Fast' in contrasting color (red/orange accents). Ensure H1 is the only H1 tag on the entire page."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render HeroSection component below BreakingNewsBar and after breadcrumb navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Build Quick Highlights overview table with CTA button",
+      "acceptanceCriteria": [
+        "Table has all 8 specified rows with correct data",
+        "Table has alternating row shading and bold label column",
+        "CTA button 'Apply Online Now 👉' appears below the table",
+        "Section uses an H2 heading"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/QuickHighlights.tsx",
+          "operation": "create",
+          "description": "Create section with H2 'Quick Overview / Sarkari Job Highlights' containing a styled table with 8 rows: Organization (All India Institute of Medical Sciences (AIIMS)), Exam Name (NORCET 10th 2026), Total Posts (2551), Start Date (24 February 2026), Last Date (16 March 2026), Application Mode (Online), Category (Government Job), Location (All India). Style with alternating row colors, bold left-column labels, colored header row. Add CTA button 'Apply Online Now 👉' below table."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render QuickHighlights component in main content area after HeroSection."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Add Important Dates section with deadline highlighting and dual CTAs",
+      "acceptanceCriteria": [
+        "Table includes all 6 date rows",
+        "Deadline rows (Last Date) are visually highlighted in red/orange",
+        "Two CTA buttons appear below the section",
+        "Section uses an H2 heading"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ImportantDates.tsx",
+          "operation": "create",
+          "description": "Create section with H2 heading containing styled table with 6 rows: Online Application Start Date (24 February 2026), Online Application Last Date (16 March 2026), Fee Payment Last Date (16 March 2026), Admit Card Release (To Be Announced), Exam Date (To Be Announced), Result Declaration (To Be Announced). Apply red/orange color accent to deadline rows. Add two CTA buttons below: 'Apply Online Now 👉' and '📲 Join WhatsApp for Fast Updates' linking to https://whatsapp.com/channel/0029VbBS8Wp5PO14qlHSRc3U."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render ImportantDates component after QuickHighlights."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Build Eligibility Criteria section with subsections in highlight boxes",
+      "acceptanceCriteria": [
+        "Three H3 subsections exist under the H2",
+        "Age relaxation table or list covers SC/ST/OBC/PwD/Ex-Servicemen",
+        "Content is in visually distinct highlight boxes",
+        "CTA button appears below the section"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/EligibilityCriteria.tsx",
+          "operation": "create",
+          "description": "Create section with H2 'Eligibility Criteria' containing three H3 subsections in styled highlight boxes with icons: (1) Educational Qualification – B.Sc Nursing or equivalent recognized by Indian Nursing Council; (2) Age Limit – Minimum 18 years, Maximum 30 years as of closing date; (3) Age Relaxation with table/list showing SC/ST: 5 years, OBC: 3 years, PwD: 10 years, Ex-Servicemen: as per govt rules; (4) Experience – Fresher candidates may apply; experience preferred but not mandatory. Add 'Apply Online Now 👉' CTA button below."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render EligibilityCriteria component after ImportantDates."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Add Vacancy Details table with post breakdown and CTA",
+      "acceptanceCriteria": [
+        "Table shows post name, institute/category, and vacancy count columns",
+        "Total row shows 2551 posts",
+        "Table has styled header and hover effect",
+        "CTA button appears below the section"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/VacancyDetails.tsx",
+          "operation": "create",
+          "description": "Create section with H2 'Vacancy Details' containing table with columns: Post Name, Category/Institute, Total Vacancies. Show Nursing Officer (General) across various AIIMS institutions totaling 2551 posts. Style with colored header, hover row highlight. Add 'Apply Online Now 👉' CTA button below."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render VacancyDetails component after EligibilityCriteria."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Add Selection Process section with numbered step-flow",
+      "acceptanceCriteria": [
+        "Three selection steps are shown in order",
+        "Each step has an H3 or bold title with description",
+        "Telegram CTA button is present below the section",
+        "Section uses an H2 heading"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/SelectionProcess.tsx",
+          "operation": "create",
+          "description": "Create section with H2 'Selection Process' containing numbered step-flow with three H3 items: (1) Computer Based Test (CBT) – Objective MCQ paper; (2) Document Verification; (3) Medical Examination. Style as vertical numbered flow with bold titles and descriptions. Add '📢 Join Telegram Channel' CTA button below linking to https://t.me/jobsindiaa_official."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render SelectionProcess component after VacancyDetails."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Add Application Fee section with category-based fee table",
+      "acceptanceCriteria": [
+        "Table shows fee for General/OBC/EWS, SC/ST/PwD categories",
+        "Exempted category row is visually distinct (green)",
+        "Payment mode is listed",
+        "CTA button appears below"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ApplicationFee.tsx",
+          "operation": "create",
+          "description": "Create section with H2 'Application Fee' containing styled table with rows: General/OBC/EWS – Rs. 3000, SC/ST/PwD – Rs. 0 (Exempted) in green highlight, Payment Mode – Online (Net Banking/Debit/Credit Card/UPI). Highlight payment deadline. Add 'Apply Online Now 👉' CTA button below."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render ApplicationFee component after SelectionProcess."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Add How To Apply section with vertical stepper guide",
+      "acceptanceCriteria": [
+        "5 numbered steps are displayed in a visual stepper layout",
+        "Each step has a colored number indicator",
+        "CTA button appears after the last step",
+        "Section uses an H2 heading"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HowToApply.tsx",
+          "operation": "create",
+          "description": "Create section with H2 'How To Apply' containing vertical numbered stepper with colored step indicators for 5 steps: Step 1 – Visit official AIIMS website (aiimsexams.ac.in); Step 2 – Click on 'New Registration' and fill in personal details; Step 3 – Upload required documents (Photo, Signature, ID Proof); Step 4 – Pay application fee online; Step 5 – Submit and download confirmation. Add '👉 Apply Online Now' CTA button below."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render HowToApply component after ApplicationFee."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Add Important Links section with prominent link cards and social CTAs",
+      "acceptanceCriteria": [
+        "Three link rows/cards are visible with styled badges",
+        "WhatsApp button links to exact URL provided",
+        "Telegram button links to exact URL provided",
+        "Official website link opens aiimsexams.ac.in in a new tab"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ImportantLinks.tsx",
+          "operation": "create",
+          "description": "Create section with H2 'Important Links' containing three visually prominent link cards/button rows styled as table or card grid with green/blue badges: (1) Apply Online – href '#apply-online' target='_blank'; (2) Official Notification PDF – href '#notification-pdf' target='_blank'; (3) Official Website – href 'https://aiimsexams.ac.in' target='_blank'. Add two prominent CTA buttons: '📲 Join WhatsApp for Fast Updates' linking to https://whatsapp.com/channel/0029VbBS8Wp5PO14qlHSRc3U and '📢 Join Telegram Channel' linking to https://t.me/jobsindiaa_official, both opening in new tabs."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render ImportantLinks component after HowToApply."
+        }
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "summary": "Add FAQ section with accordion UI and ensure JSON-LD schema alignment",
+      "acceptanceCriteria": [
+        "At least 8 FAQ items are rendered on the page as an accordion",
+        "Each answer is 40–80 words",
+        "Corresponding JSON-LD FAQPage schema is present in the document head",
+        "Section uses an H2 heading"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/FAQSection.tsx",
+          "operation": "create",
+          "description": "Create section with H2 'Frequently Asked Questions (FAQs)' containing accordion/expandable UI with minimum 8 questions: (1) What is AIIMS NORCET 10th 2026? (2) How many vacancies are there in NORCET 10? (3) What is the last date to apply for AIIMS NORCET 2026? (4) What is the age limit for NORCET 10th? (5) What is the application fee for AIIMS NORCET? (6) What is the educational qualification required? (7) What is the selection process for AIIMS NORCET? (8) How to apply online for AIIMS NORCET 10th 2026? Each answer should be 40–80 words. Export FAQ data structure for reuse in JSON-LD schema (REQ-1)."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render FAQSection component after ImportantLinks."
+        },
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Ensure the JSON-LD FAQPage schema script in the head includes the same 8+ FAQ items rendered in FAQSection component, matching question text and answer content exactly."
+        }
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "summary": "Add Internal Links / Related Jobs navigation section at bottom",
+      "acceptanceCriteria": [
+        "Four internal link items are rendered as styled clickable elements",
+        "Links are grouped in a visually distinct 'Related Jobs' section",
+        "Section appears near the bottom of the page"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/RelatedJobs.tsx",
+          "operation": "create",
+          "description": "Create section with heading 'Internal Links / Related Jobs' containing four styled link cards or badge tags: (1) Latest Nursing Jobs, (2) AIIMS Recruitment, (3) Government Jobs 2026, (4) Admit Card Section. Use anchor links or placeholder href styled as clickable badges/chips for internal linking SEO signals."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render RelatedJobs component after FAQSection, near the bottom of the page layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "summary": "Apply premium visual design theme with mobile-responsive layout and branding elements",
+      "acceptanceCriteria": [
+        "Page uses a consistent deep navy + red/orange color scheme",
+        "All section tables are horizontally scrollable on mobile",
+        "Featured image area with correct ALT text is present near the H1",
+        "Breadcrumb navigation is visible",
+        "Select section headings include Hindi translations",
+        "Page layout looks visually premium and trustworthy"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Define global color palette using deep navy/dark teal as primary, bold red/orange accents for urgency elements, white and light grey for content backgrounds. Configure bold typography hierarchy with large H1, clear H2/H3 sizing, readable body text. Ensure mobile-first responsive styles with horizontal scrolling for tables on small screens. Apply card-based layout with padding, drop shadows, and clean spacing."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme with custom colors: primary deep navy (#1E3A5F or similar), accent red (#DC2626), accent orange (#F97316), secondary teal (#0D9488). Configure custom spacing and shadow utilities for premium card layouts."
+        },
+        {
+          "path": "frontend/src/components/Breadcrumb.tsx",
+          "operation": "create",
+          "description": "Create breadcrumb navigation component showing 'Home > Government Jobs > AIIMS Recruitment' using sticky or static positioning near the top of the page."
+        },
+        {
+          "path": "frontend/src/components/FeaturedImage.tsx",
+          "operation": "create",
+          "description": "Create featured image component using the generated image file frontend/public/assets/generated/aiims-norcet-banner.dim_1200x400.png with ALT text 'AIIMS NORCET 10th Nursing Officer Online Form 2026'. Position near the top of the article, after breadcrumb and before or alongside the H1."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render Breadcrumb component at the top of the layout (after BreakingNewsBar, before HeroSection). Import and render FeaturedImage component near the H1 in HeroSection or immediately before it. Ensure all section components support Hindi + English mixed wording for select labels (e.g., 'आवेदन करें / Apply Now', 'महत्वपूर्ण तिथियां / Important Dates')."
+        }
+      ]
+    }
+  ]
+}

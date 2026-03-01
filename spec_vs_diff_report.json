@@ -1,0 +1,105 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-03-01T07:16:12.216Z",
+  "summary": "The diff implements the vast majority of the 14 requirements for the AIIMS NORCET 10th Nursing Officer 2026 page. All major sections are present including breaking news bar, hero/H1, quick highlights, important dates, eligibility, vacancy details, selection process, application fee, how to apply, important links, FAQ accordion, and related jobs. However, the index.html file is entirely absent from the diff, making it impossible to confirm REQ-1 meta tags, canonical slug, and JSON-LD schema injection. The Apply Online and Official Notification PDF links use wrong hrefs. Several out-of-scope features were also added.",
+  "missing_requirements": [
+    {
+      "id": "REQ-1",
+      "requirement": "Inject SEO meta tags in HTML document head: Meta Title, Meta Description, canonical slug path '/aiims-norcet-10th-nursing-officer-2026', and JSON-LD FAQ Schema script in the head",
+      "reason": "The index.html file is not present in the diff. The meta title, meta description, canonical link tag, and JSON-LD FAQPage script in the document head cannot be verified. The FAQSection component exports faqData but there is no evidence of a script type application/ld+json tag being injected into the HTML head.",
+      "evidence": []
+    },
+    {
+      "id": "REQ-11",
+      "requirement": "Apply Online link must use href placeholder '#apply-online' and Official Notification PDF must use href placeholder '#notification-pdf', both opening in new tabs",
+      "reason": "In ImportantLinks.tsx, both 'Apply Online' and 'Official Notification PDF' use href='https://aiimsexams.ac.in' instead of the specified placeholder hrefs '#apply-online' and '#notification-pdf'.",
+      "evidence": [
+        "frontend/src/components/ImportantLinks.tsx"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Internet Identity authentication hooks and actor management were included",
+      "reason": "The build request explicitly states 'No user authentication or login functionality' and 'No backend database or Motoko canister logic required'. These files implement ICP Internet Identity auth flows and canister actor creation, which are explicitly excluded.",
+      "evidence": [
+        "frontend/src/hooks/useActor.ts",
+        "frontend/src/hooks/useInternetIdentity.ts"
+      ]
+    },
+    {
+      "description": "A backend Motoko actor file was added",
+      "reason": "The build request explicitly states 'No backend database or Motoko canister logic required – this is a static content page'. Adding even an empty actor is outside the stated non-goals.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    },
+    {
+      "description": "QuickHighlights section includes a WhatsApp CTA button in addition to Apply CTA",
+      "reason": "REQ-4 only specifies a single 'Apply Online Now' CTA below the Quick Highlights table. Adding a WhatsApp CTA was not specified for this section.",
+      "evidence": [
+        "frontend/src/components/QuickHighlights.tsx"
+      ]
+    },
+    {
+      "description": "HowToApply section includes a WhatsApp CTA button in addition to the Apply CTA",
+      "reason": "REQ-10 specifies only 'Apply Online Now' CTA after the last step. No WhatsApp button was requested for this section.",
+      "evidence": [
+        "frontend/src/components/HowToApply.tsx"
+      ]
+    },
+    {
+      "description": "VacancyDetails section includes a Telegram CTA button",
+      "reason": "REQ-7 only specifies 'Apply Online Now' CTA below the vacancy table. A Telegram CTA was not requested for this section.",
+      "evidence": [
+        "frontend/src/components/VacancyDetails.tsx"
+      ]
+    },
+    {
+      "description": "A full site header with logo, navigation links, and Telegram button was added above the breadcrumb",
+      "reason": "The build request does not specify a site header or logo bar. REQ-14 mentions a sticky top navigation or breadcrumb trail only, not a full site header with branding and nav links.",
+      "evidence": [
+        "frontend/src/App.tsx"
+      ]
+    },
+    {
+      "description": "A SiteFooter component with social CTAs, quick links, and disclaimer was added",
+      "reason": "No footer section was specified anywhere in the build request requirements.",
+      "evidence": [
+        "frontend/src/components/SiteFooter.tsx"
+      ]
+    }
+  ],
+  "confidence": 0.72,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/ApplicationFee.tsx",
+    "frontend/src/components/BreadcrumbNav.tsx",
+    "frontend/src/components/BreakingNewsBar.tsx",
+    "frontend/src/components/CTAButtons.tsx",
+    "frontend/src/components/EligibilityCriteria.tsx",
+    "frontend/src/components/FAQSection.tsx",
+    "frontend/src/components/HeroSection.tsx",
+    "frontend/src/components/HowToApply.tsx",
+    "frontend/src/components/ImportantDates.tsx",
+    "frontend/src/components/ImportantLinks.tsx",
+    "frontend/src/components/QuickHighlights.tsx",
+    "frontend/src/components/RelatedJobs.tsx",
+    "frontend/src/components/SectionCard.tsx",
+    "frontend/src/components/SelectionProcess.tsx",
+    "frontend/src/components/SiteFooter.tsx",
+    "frontend/src/components/VacancyDetails.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

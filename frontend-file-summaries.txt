@@ -1,0 +1,22 @@
+{
+  "frontend/index.html": "SEO-optimized HTML entry point with meta title (60 chars), meta description (160 chars), canonical link, Open Graph tags, and JSON-LD FAQPage schema with 10 FAQ items for AIIMS NORCET 10th 2026.",
+  "frontend/src/index.css": "Global CSS with Google Fonts (Inter + Poppins), OKLCH color system using deep navy primary and red/orange urgency accents, custom utility classes for CTA buttons, section cards, step numbers, and urgency animations.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with custom font families (Inter/Poppins), navy/urgent/success/teal/orange color palettes using OKLCH tokens, custom shadows, and urgency animation keyframes.",
+  "frontend/src/App.tsx": "Main app component rendering the full AIIMS NORCET 10th 2026 job post page with site header, breadcrumb, all content sections, and footer in a single-page layout.",
+  "frontend/src/components/BreakingNewsBar.tsx": "Sticky full-width red urgency banner with pulsing animation announcing AIIMS NORCET 10th 2551 Vacancy 2026 with Apply Now CTA.",
+  "frontend/src/components/BreadcrumbNav.tsx": "Breadcrumb navigation component showing Home > Government Jobs > AIIMS Recruitment > NORCET 10th 2026 path using shadcn Breadcrumb components.",
+  "frontend/src/components/HeroSection.tsx": "Hero section with featured banner image, emotional trigger badges (Massive Vacancy, Golden Opportunity, Limited Time, Apply Fast), the sole H1 heading, Hindi+English sub-headline, and quick stats grid.",
+  "frontend/src/components/CTAButtons.tsx": "Reusable CTA button group component supporting Apply Online, WhatsApp, and Telegram buttons with exact provided URLs and styled gradients.",
+  "frontend/src/components/SectionCard.tsx": "Reusable section wrapper with deep navy gradient header supporting title, Hindi subtitle, and icon, used by all content sections.",
+  "frontend/src/components/QuickHighlights.tsx": "Quick overview table with 8 rows of job highlights (organization, exam, posts, dates, mode, category, location) with alternating rows and urgency highlighting.",
+  "frontend/src/components/ImportantDates.tsx": "Important dates section with 6-row table, red/orange urgency highlighting on deadline rows, and alert banner for last date warning.",
+  "frontend/src/components/EligibilityCriteria.tsx": "Eligibility section with four H3 highlight boxes covering educational qualification, age limit (18-30 years), age relaxation table (SC/ST/OBC/PwD/Ex-Servicemen), and experience requirements.",
+  "frontend/src/components/VacancyDetails.tsx": "Vacancy details table showing 12 AIIMS institutions with post-wise breakdown totaling 2551 Nursing Officer posts, with hover effects and total row.",
+  "frontend/src/components/SelectionProcess.tsx": "Three-step selection process (CBT, Document Verification, Medical Examination) displayed as numbered step-flow cards with icons and descriptions.",
+  "frontend/src/components/ApplicationFee.tsx": "Application fee table with category-wise fees (₹3000 for General/OBC/EWS, exempted for SC/ST/PwD) with green highlighting for exempted rows and payment deadline alert.",
+  "frontend/src/components/HowToApply.tsx": "Five-step numbered stepper guide for online application process with colored step indicators, descriptions, and official website link.",
+  "frontend/src/components/ImportantLinks.tsx": "Important links section with three styled link cards (Apply Online, Notification PDF, Official Website) plus WhatsApp and Telegram social CTA buttons with exact provided URLs.",
+  "frontend/src/components/FAQSection.tsx": "FAQ accordion section with 10 questions and answers (40-80 words each) in Hindi+English mix, using shadcn Accordion component with numbered indicators.",
+  "frontend/src/components/RelatedJobs.tsx": "Related jobs internal linking section with four styled clickable cards for Latest Nursing Jobs, AIIMS Recruitment, Government Jobs 2026, and Admit Card Section.",
+  "frontend/src/components/SiteFooter.tsx": "Site footer with social CTA strip (WhatsApp/Telegram), three-column layout (branding, quick links, disclaimer), copyright with dynamic year, and caffeine.ai attribution with UTM tracking."
+}
